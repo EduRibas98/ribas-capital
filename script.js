@@ -3,18 +3,18 @@ const TOKEN = "ohykvzJTUhjzwGW3Rw89XB";
 
 // --- INDICADORES MANUAIS (Altere aqui para atualizar o site todo) ---
 const INDICADORES = {
-    bitcoin: 394492.77,
-    ipca: 0.0472, // 4.72% ao ano
+    bitcoin: 275650.21,
+    ipca: 0.0508, // 4.72% ao ano
     cdi: 0.1365   // 13.65% ao ano
 };
 
 const meusAtivos = {
     acoes: {
-        "LEVE3": 57, "ITSA3": 84, "WEGE3": 42, "BALM3": 44, "EGIE3": 74, "KLBN3":425,
-        "JHSF3": 138, "MDIA3": 104, "BBDC3": 102, "BPAC3":68, "AUVP11": 19
+        "LEVE3": 57, "ITSA3": 91, "WEGE3": 42, "BALM3": 49, "EGIE3": 91, "KLBN3":677,
+        "JHSF3": 163, "MDIA3": 127, "BBDC3": 102, "BPAC3":80, "AUVP11": 20
     },
     fiis: {
-        "KNRI11": 3, "HGBS11": 46, "BTLG11": 8, "TVRI11": 9, "HGLG11": 3, "XPML11": 8
+        "KNRI11": 4, "HGBS11": 54, "BTLG11": 8, "TVRI11": 11, "HGLG11": 4, "XPML11": 10
     },
     internacional: {
         "BRK-B": 0.17804802, "GOOGL": 0.3531, "JPM": 0.4465, "KO": 0.9565
@@ -23,8 +23,8 @@ const meusAtivos = {
         "BTC": 0.00273011
     },
     imoveisFisicos: 28637.25, 
-    rendaFixa: 9690.00,
-    custoAquisicao: 44829.85 
+    rendaFixa: 9997.48,
+    custoAquisicao: 49334.88 
 };
 
 let meuGrafico = null;
